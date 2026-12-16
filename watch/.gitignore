@@ -1,0 +1,12 @@
+*.xcodeproj/
+AudayKit/.build/
+AudayKit/.swiftpm/
+build/
+DerivedData/
+# scripts/get-onnxruntime.sh downloads this
+OnnxRuntime/onnxruntime.xcframework/
+Config/Local.xcconfig
+# XcodeGen writes these from project.yml
+AudayWatch/Info.plist
+AudayPhone/Info.plist
+AudayPhone/AudayPhone.entitlements

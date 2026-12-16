@@ -1,0 +1,6 @@
+line-length = 130
+
+[lint]
+# Real mistakes only. E731 (short local lambdas) and B905 (zip of lists built side by side) are this code's style.
+select = ["E4", "E7", "E9", "F", "B", "PLE"]
+ignore = ["B905", "E731"]
